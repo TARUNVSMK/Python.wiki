@@ -1,22 +1,22 @@
 = Intro to Programming with Python
 
-===Software
+=== Software
 
 Software is a set of instructions to the hardware.
 
-===Programming
+=== Programming
 
 Programming means writing the instructions to create a software.
 
-===Code
+=== Code
 
 The instructions that we write to create software is called Code.
 
-===Syntax
+=== Syntax
 
 Similar to Grammar rules in English, Hindi, each programming language has a unique set of rules. These rules are called the Syntax of a Programming Language.
 
-==Why Python
+== Why Python
 Python is an easy to learn, powerful programming language. With Python, it is possible to create programs with minimal amount of code. Look at the code in Java and Python used for printing the message "Hello World"
 
 
@@ -65,26 +65,91 @@ Output:
 Possible mistakes you may make while writing Python code to display the message "Hello World"
 
 === Spelling Mistake in print
- prnt("Hello World!")
+```python
+prnt("Hello World!")
+```
 === Uppercase ‘P’ in Print
- Print("Hello World!")
+```python
+Print("Hello World!")
+```
 === Missing quotes
- print(Hello World!)
+```Python 
+print(Hello World!)
+```
 === Missing parentheses
- print("Hello World!"
-
+```python
+print("Hello World!"
+```
 
 
 == Printing Without Quotes
 If we want to print the numerical result of 2 + 5, we do not add quotes.
 
 Code:
+```python
  print(2 + 5)
+```
 Output:
  7
 If we want to print the exact message "2 + 5", then we add the quotes.
 
 Code:
+```python
  print("2 + 5")
+```
 Output:
  2 + 5
+
+
+== Calculations with python 
+==Addition
+
+Addition is denoted by + sign.
+It gives the sum of two numbers.
+
+Code:
+```python
+print(2 + 5) 
+print(1 + 1.5)
+```
+
+Output:
+ 7 
+ 2.5
+==Subtraction
+
+Subtraction is denoted by - sign.
+It gives the difference between two numbers.
+
+Code:
+```PYTHON
+print(5 - 2)
+```
+Output:
+ 3
+==Multiplication
+
+Multiplication is denoted by * sign.
+
+Code:
+```python
+print(2 * 5)
+print(5 * 0.5)
+```
+Output:
+ 10
+ 2.5
+
+
+==Division
+
+Division is denoted by / sign.
+
+Code
+```PYTHON
+print(5 / 2)
+print(4/2)
+```
+Output
+ 2.5
+ 2.0
